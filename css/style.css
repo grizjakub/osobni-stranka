@@ -295,8 +295,40 @@ td {
   }
 }
 
+/* Vyšší kontrast: barvy na úrovni AAA (7:1), výraznější okraje, podtržené odkazy, žádné přechody za textem */
 @media (prefers-contrast: more) {
-  /* TODO */
+  :root {
+    --bg: #fff;
+    --text: #000;
+    --muted: #1f1f1f;
+    --link: #0033a0;
+    --card-bg: #fff;
+    --card-border: #000;
+    --focus: #9e0000;
+  }
+
+  body {
+    background: var(--bg);
+  }
+
+  .card,
+  th,
+  td {
+    border-width: 2px;
+  }
+
+  a,
+  .site-header nav a {
+    text-decoration: underline;
+  }
+
+  .site-header nav a {
+    border-width: 3px;
+  }
+
+  :focus-visible {
+    outline-width: 4px;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
