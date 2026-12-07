@@ -331,6 +331,20 @@ td {
   }
 }
 
+/* Kombinace: tmavý režim a zároveň vyšší kontrast, jinak by byl černý text na tmavém pozadí */
+@media (prefers-color-scheme: dark) and (prefers-contrast: more) {
+  :root {
+    --bg: #000;
+    --text: #fff;
+    --muted: #e6e6e6;
+    --link: #a8c7ff;
+    --on-link: #000;
+    --card-bg: #000;
+    --card-border: #fff;
+    --focus: #ffb4ab;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   /* TODO */
 }
