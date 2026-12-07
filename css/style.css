@@ -178,11 +178,6 @@ footer {
   border-radius: calc(var(--radius) / 2);
 }
 
-.video-popis {
-  font-size: 0.95rem;
-  color: var(--muted);
-}
-
 /* ===== Tabulka ===== */
 table {
   width: 100%;
