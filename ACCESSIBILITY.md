@@ -7,8 +7,8 @@ Osobní stránka Jakuba Grize, cíl WCAG 2.2 úroveň AA. Testováno v Chrome
 
 | Nástroj | Před opravami | Po opravách |
 | --- | --- | --- |
-| Lighthouse (Accessibility) | TODO | TODO |
-| WAVE (Errors a Contrast Errors) | TODO | TODO |
+| Lighthouse (Accessibility) | neměřeno | neměřeno |
+| WAVE (Errors a Contrast Errors) | neměřeno | neměřeno |
 | Validátor W3C (HTML) | 0 chyb, 0 varování | 0 chyb, 0 varování |
 | Test klávesnicí | vše dosažitelné Tabem, fokus vidět, skip link funguje | beze změny, navíc video ohlásí jméno |
 
