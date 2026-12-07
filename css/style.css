@@ -350,8 +350,22 @@ td {
   }
 }
 
+/* Omezený pohyb: bez plynulého rolování, náběhu karet, zvedání karet i přechodů barev */
 @media (prefers-reduced-motion: reduce) {
-  /* TODO */
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+
+  .projects .card:hover {
+    transform: none;
+  }
 }
 
 @media (prefers-reduced-transparency: reduce) {
