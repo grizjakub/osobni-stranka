@@ -155,12 +155,12 @@ footer {
 @keyframes card-in {
   from {
     opacity: 0;
-    transform: translateY(0.75rem);
+    translate: 0 0.75rem;
   }
 
   to {
     opacity: 1;
-    transform: none;
+    translate: none;
   }
 }
 
@@ -177,6 +177,11 @@ footer {
 
 .projects .card {
   margin: 0;
+  transition: transform 0.25s ease-out;
+}
+
+.projects .card:hover {
+  transform: translateY(-0.25rem);
 }
 
 .projects img {
@@ -345,8 +350,22 @@ td {
   }
 }
 
+/* Omezený pohyb: bez plynulého rolování, náběhu karet, zvedání karet i přechodů barev */
 @media (prefers-reduced-motion: reduce) {
-  /* TODO */
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+
+  .projects .card:hover {
+    transform: none;
+  }
 }
 
 @media (prefers-reduced-transparency: reduce) {
