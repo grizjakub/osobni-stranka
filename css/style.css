@@ -5,11 +5,13 @@
   --text: #1b1d21;
   --muted: #4a4f57;
   --link: #0b57d0;
+  --on-link: #fff;
   --card-bg: rgb(255 255 255 / 0.72);
   --card-border: #c9ced6;
   --focus: #b3261e;
   --radius: 0.75rem;
   --space: 1rem;
+  color-scheme: light dark;
 }
 
 /* ===== Základ (mobile first) ===== */
@@ -127,7 +129,7 @@ footer {
 
 .site-header nav a:hover {
   background: var(--link);
-  color: #fff;
+  color: var(--on-link);
 }
 
 main section {
@@ -278,9 +280,18 @@ td {
   }
 }
 
+/* Tmavý režim: jen jiné hodnoty proměnných, zbytek stylů zůstává */
 @media (prefers-color-scheme: dark) {
   :root {
-    /* TODO */
+    --bg: #121417;
+    --bg-accent: #1a2230;
+    --text: #e8eaed;
+    --muted: #b4b9c2;
+    --link: #8ab4f8;
+    --on-link: #10131a;
+    --card-bg: rgb(32 36 43 / 0.72);
+    --card-border: #3c434e;
+    --focus: #f28b82;
   }
 }
 
