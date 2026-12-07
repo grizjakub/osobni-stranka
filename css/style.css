@@ -383,6 +383,32 @@ td {
   }
 }
 
+/* Vynucené barvy (vysoký kontrast ve Windows): okraje a fokus systémovými barvami, žádné box-shadow */
 @media (forced-colors: active) {
-  /* TODO */
+  .card,
+  table,
+  th,
+  td {
+    border: 1px solid CanvasText;
+  }
+
+  .site-header nav a {
+    border: 2px solid LinkText;
+  }
+
+  .site-header nav a:hover {
+    border-color: Highlight;
+  }
+
+  .skip-link {
+    border: 2px solid CanvasText;
+  }
+
+  video {
+    border: 1px solid CanvasText;
+  }
+
+  :focus-visible {
+    outline: 3px solid Highlight;
+  }
 }
