@@ -167,6 +167,22 @@ footer {
   border-radius: calc(var(--radius) / 2);
 }
 
+.projects video {
+  display: block;
+  width: auto;
+  max-width: 100%;
+  height: auto;
+  max-height: 28rem;
+  margin-inline: auto;
+  background: #000;
+  border-radius: calc(var(--radius) / 2);
+}
+
+.video-popis {
+  font-size: 0.95rem;
+  color: var(--muted);
+}
+
 /* ===== Tabulka ===== */
 table {
   width: 100%;
