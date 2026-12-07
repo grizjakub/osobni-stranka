@@ -1,0 +1,16 @@
+# Systémové soubory
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editory
+.vscode/
+.idea/
+*.swp
+
+# Nástroje Claude Code
+.claude/
+
+# Dočasné soubory
+*.tmp
+*.log
