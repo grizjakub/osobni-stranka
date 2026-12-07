@@ -67,6 +67,28 @@ a:hover {
   text-decoration-thickness: 0.15em;
 }
 
+/* ===== Fokus a skip link ===== */
+:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 3px;
+  border-radius: 0.2rem;
+}
+
+.skip-link {
+  position: absolute;
+  left: 1rem;
+  top: -10rem;
+  z-index: 10;
+  padding: 0.75rem 1rem;
+  background: var(--text);
+  color: var(--bg);
+  border-radius: 0.3rem;
+}
+
+.skip-link:focus {
+  top: 1rem;
+}
+
 /* ===== Rozvržení ===== */
 .site-header,
 main,
