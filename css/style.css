@@ -154,6 +154,19 @@ footer {
   margin-block-end: 1rem;
 }
 
+.projects {
+  display: grid;
+  gap: 1rem;
+}
+
+.projects .card {
+  margin: 0;
+}
+
+.projects img {
+  border-radius: calc(var(--radius) / 2);
+}
+
 /* ===== Tabulka ===== */
 table {
   width: 100%;
