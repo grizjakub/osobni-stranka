@@ -42,10 +42,10 @@ Kritéria označená „nové“ přibyla ve verzi 2.2.
 
 | Kritérium | Název | Úroveň | Stav | Kde a jak / proč ne |
 | --- | --- | --- | --- | --- |
-| 1.1.1 | Non-text Content | A | Splněno | všechny obrázky mají výstižný `alt`, video má `aria-label` a popis děje v odstavci u něj |
-| 1.2.1 | Audio-only and Video-only (Prerecorded) | A | Splněno | video z lezení nemá informační zvuk (jen ruch), textovou alternativou je odstavec u videa propojený přes `aria-describedby` |
+| 1.1.1 | Non-text Content | A | Splněno | všechny obrázky mají výstižný `alt`, video má `aria-label` a popis děje pro čtečky (`.sr-only`) |
+| 1.2.1 | Audio-only and Video-only (Prerecorded) | A | Splněno | video z lezení nemá informační zvuk (jen ruch), textovou alternativou je popis děje pro čtečky (`.sr-only`) propojený přes `aria-describedby` |
 | 1.2.2 | Captions (Prerecorded) | A | Splněno | video má stopu titulků `lezeni.cs.vtt`, která uvádí, že zní jen ruch haly a nikdo nemluví |
-| 1.2.3 | Audio Description or Media Alternative (Prerecorded) | A | Splněno | textová alternativa popisuje celý děj videa (odstavec u videa) |
+| 1.2.3 | Audio Description or Media Alternative (Prerecorded) | A | Splněno | textová alternativa popisuje celý děj videa (popis pro čtečky u videa) |
 | 1.2.4 | Captions (Live) | AA | Nevztahuje se | na stránce není živé vysílání |
 | 1.2.5 | Audio Description (Prerecorded) | AA | Nevztahuje se | zvuk videa nenese informace, video se posuzuje jako video-only (viz 1.2.1), děj je popsaný textem |
 | 1.3.1 | Info and Relationships | A | Splněno | `header`, `nav`, `main`, `section`, `article`, `footer`, `address`; nadpisy h1–h3; tabulka s `caption` a `th` se `scope` |
@@ -76,7 +76,7 @@ Kritéria označená „nové“ přibyla ve verzi 2.2.
 | 2.4.1 | Bypass Blocks | A | Splněno | skip link „Přejít na obsah“ jako první prvek a orientační body `header`, `nav`, `main` |
 | 2.4.2 | Page Titled | A | Splněno | `<title>Jakub Griz – osobní stránka</title>` |
 | 2.4.3 | Focus Order | A | Splněno | fokus jde shora dolů ve stejném pořadí jako obsah |
-| 2.4.4 | Link Purpose (In Context) | A | Splněno | texty odkazů dávají smysl samy (sekce, e-mail, telefon) |
+| 2.4.4 | Link Purpose (In Context) | A | Splněno | texty odkazů dávají smysl samy (sekce, e-mail, telefon, „mém profilu na Letterboxd“, „Lešení Štěchovice“) |
 | 2.4.5 | Multiple Ways | AA | Nevztahuje se | web má jedinou stránku, kritérium se týká sady stránek |
 | 2.4.6 | Headings and Labels | AA | Splněno | nadpisy popisují obsah sekcí, popisky „E-mail:“ a „Telefon:“ |
 | 2.4.7 | Focus Visible | AA | Splněno | `:focus-visible` s obrysem 3 px, ve vynucených barvách `Highlight` |
@@ -93,7 +93,7 @@ Kritéria označená „nové“ přibyla ve verzi 2.2.
 | Kritérium | Název | Úroveň | Stav | Kde a jak / proč ne |
 | --- | --- | --- | --- | --- |
 | 3.1.1 | Language of Page | A | Splněno | `<html lang="cs">` |
-| 3.1.2 | Language of Parts | AA | Splněno | anglické názvy mají `lang="en"` |
+| 3.1.2 | Language of Parts | AA | Splněno | anglické názvy (hra, Vampire Survivors, Dead Poets Society, Letterboxd) mají `lang="en"` |
 | 3.2.1 | On Focus | A | Splněno | zaostření nic nespustí ani nepřesměruje |
 | 3.2.2 | On Input | A | Nevztahuje se | na stránce nejsou formulářové prvky |
 | 3.2.3 | Consistent Navigation | AA | Nevztahuje se | web má jedinou stránku |
