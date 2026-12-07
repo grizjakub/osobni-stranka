@@ -1,3 +1,152 @@
+/* ===== Proměnné ===== */
+:root {
+  --bg: #f4f5f7;
+  --bg-accent: #dfe7f5;
+  --text: #1b1d21;
+  --muted: #4a4f57;
+  --link: #0b57d0;
+  --card-bg: rgb(255 255 255 / 0.72);
+  --card-border: #c9ced6;
+  --focus: #b3261e;
+  --radius: 0.75rem;
+  --space: 1rem;
+}
+
+/* ===== Základ (mobile first) ===== */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 1rem;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--text);
+  background: linear-gradient(160deg, var(--bg) 0%, var(--bg-accent) 100%) fixed;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+h1,
+h2,
+h3 {
+  line-height: 1.25;
+}
+
+h1 {
+  font-size: 2rem;
+  margin: 0 0 0.5rem;
+}
+
+h2 {
+  font-size: 1.5rem;
+}
+
+h3 {
+  font-size: 1.2rem;
+}
+
+a {
+  color: var(--link);
+  text-underline-offset: 0.15em;
+}
+
+a:hover {
+  text-decoration-thickness: 0.15em;
+}
+
+/* ===== Rozvržení ===== */
+.site-header,
+main,
+footer {
+  width: min(100% - 2 * var(--space), 60rem);
+  margin-inline: auto;
+}
+
+.site-header {
+  padding-block: 2rem 1rem;
+}
+
+.site-header nav ul {
+  list-style: none;
+  margin: 1rem 0 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.site-header nav a {
+  display: inline-block;
+  min-height: 2.75rem;
+  padding: 0.6rem 0.25rem;
+}
+
+main section {
+  margin-block: 2rem;
+}
+
+footer {
+  padding-block: 2rem;
+  color: var(--muted);
+}
+
+/* ===== Karty ===== */
+.card {
+  background: var(--card-bg);
+  backdrop-filter: blur(8px);
+  border: 1px solid var(--card-border);
+  border-radius: var(--radius);
+  padding: 1.25rem;
+  margin-block: 1rem;
+  animation: card-in 0.5s ease-out both;
+}
+
+@keyframes card-in {
+  from {
+    opacity: 0;
+    transform: translateY(0.75rem);
+  }
+
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* ===== Tabulka ===== */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--card-bg);
+}
+
+caption {
+  text-align: left;
+  font-weight: 600;
+  padding-block: 0.5rem;
+}
+
+th,
+td {
+  text-align: left;
+  padding: 0.5rem 0.75rem;
+  border-bottom: 1px solid var(--card-border);
+}
+
+/* ===== Media rules ===== */
 @media (min-width: 40em) {
   /* TODO */
 }
