@@ -1,13 +1,20 @@
-# Osobní stránka
+# Osobní stránka – Jakub Griz
 
-Jednoduchá osobní stránka v čistém HTML a CSS, bez frameworků a bez sestavování.
+**Nasazená stránka:** https://grizjakub.github.io/osobni-stranka/
+
+Osobní stránka studenta SPŠE Ječná v čistém HTML a CSS, bez frameworků a bez sestavování.
+Obsahuje úvod, sekci O mně s fotkou, šest projektů a zájmů (vlastní hra Fields of Holy Spirit,
+škola, brigády na stavbách, vaření, lezení s videem a film), tabulku dovedností a kontakt.
+Stránka je přístupná podle WCAG 2.2 na úrovni AA (viz `ACCESSIBILITY.md`) a přizpůsobí se
+šířce okna i nastavením systému, jako je tmavý režim nebo omezený pohyb.
 
 ## Struktura
 
 - `index.html` – obsah stránky
 - `css/style.css` – styly včetně media rules (tmavý režim, vyšší kontrast, omezení pohybu…)
 - `img/` – obrázky
-- `video/` – video z lezení
+- `video/` – video z lezení a jeho titulky (`.vtt`)
+- `.github/workflows/pages.yml` – automatické nasazení na GitHub Pages
 - `ACCESSIBILITY.md` – zpráva o přístupnosti (WCAG 2.2 A a AA)
 
 ## Media rules
@@ -24,8 +31,12 @@ Jednoduchá osobní stránka v čistém HTML a CSS, bez frameworků a bez sestav
 
 ## Spuštění
 
-Stačí otevřít `index.html` v prohlížeči.
+Stačí otevřít `index.html` v prohlížeči. Video a titulky spolehlivě fungují přes lokální
+server, například `python -m http.server` ve složce projektu.
 
 ## Zveřejnění
 
-Stránka je publikovaná přes GitHub Pages z větve `main`.
+Stránka se nasazuje přes GitHub Actions na GitHub Pages po každém pushi do větve `main`:
+https://grizjakub.github.io/osobni-stranka/
+
+Odevzdaná verze je označená tagem `v1.0`.
