@@ -7,6 +7,7 @@
   --link: #0b57d0;
   --on-link: #fff;
   --card-bg: rgb(255 255 255 / 0.72);
+  --card-bg-solid: #fff;
   --card-border: #c9ced6;
   --focus: #b3261e;
   --radius: 0.75rem;
@@ -295,6 +296,7 @@ td {
     --link: #8ab4f8;
     --on-link: #10131a;
     --card-bg: rgb(32 36 43 / 0.72);
+    --card-bg-solid: #20242b;
     --card-border: #3c434e;
     --focus: #f28b82;
   }
@@ -308,6 +310,7 @@ td {
     --muted: #1f1f1f;
     --link: #0033a0;
     --card-bg: #fff;
+    --card-bg-solid: #fff;
     --card-border: #000;
     --focus: #9e0000;
   }
@@ -345,6 +348,7 @@ td {
     --link: #a8c7ff;
     --on-link: #000;
     --card-bg: #000;
+    --card-bg-solid: #000;
     --card-border: #fff;
     --focus: #ffb4ab;
   }
@@ -368,8 +372,15 @@ td {
   }
 }
 
+/* Méně průhlednosti: plné pozadí karet místo poloprůhledného a bez rozostření */
 @media (prefers-reduced-transparency: reduce) {
-  /* TODO */
+  :root {
+    --card-bg: var(--card-bg-solid);
+  }
+
+  .card {
+    backdrop-filter: none;
+  }
 }
 
 @media (forced-colors: active) {
