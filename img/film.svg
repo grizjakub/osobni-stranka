@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <rect width="800" height="600" fill="#f2b8c6"/>
+  <text x="400" y="250" font-family="system-ui, sans-serif" font-size="38" font-weight="700" fill="#1b1d21" text-anchor="middle">ZÁSTUPNÝ OBRÁZEK</text>
+  <text x="400" y="320" font-family="system-ui, sans-serif" font-size="32" fill="#1b1d21" text-anchor="middle">Sem přijde fotka</text>
+  <text x="400" y="365" font-family="system-ui, sans-serif" font-size="32" fill="#1b1d21" text-anchor="middle">k filmu a FAMU</text>
+</svg>
